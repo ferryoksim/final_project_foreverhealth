@@ -114,7 +114,7 @@ img { max-width: 100%; display: block; }
 .badge-warning { color: var(--warning); }
 .badge-danger  { color: var(--danger); }
 .badge-info    { color: var(--text-muted); }
-.badge-teal    { color: var(--primary-dark); }
+.badge-orange    { color: var(--primary-dark); }
 .badge-neutral { color: var(--text-light); }
 
 /* ================= ALERTS ================= */
@@ -286,7 +286,6 @@ img { max-width: 100%; display: block; }
     color: var(--text-light);
 }
 
-.disclaimer-text { margin: 0 0 0.3rem; color: var(--text-muted); }
 .footer-meta { margin: 0; }
 
 /* ================= CARDS & GRIDS ================= */
@@ -403,20 +402,10 @@ textarea.form-control { min-height: 100px; resize: vertical; }
 .table-actions { display: inline-flex; align-items: center; gap: 0.4rem; }
 .inline-form { display: inline; margin: 0; }
 
-/* ================= EMPTY STATE & DISCLAIMER ================= */
+/* ================= EMPTY STATE ================= */
 .empty-state { text-align: center; padding: 2rem 1rem; border: 1px dashed var(--border-strong); border-radius: var(--radius-md); }
 .empty-state-title { margin: 0 0 0.3rem; font-size: 1rem; font-weight: 600; }
 .empty-state-text { margin: 0 0 1rem; font-size: 0.88rem; color: var(--text-light); }
-
-.disclaimer-box {
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--border-strong);
-    color: var(--text-muted);
-    border-radius: var(--radius-sm);
-    padding: 0.75rem 1rem;
-    font-size: 0.85rem;
-    margin-top: 1rem;
-}
 
 /* ================= QUICK ACTIONS & CHARTS ================= */
 .quick-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.25rem; }
@@ -460,6 +449,19 @@ textarea.form-control { min-height: 100px; resize: vertical; }
     color: var(--text-light);
     padding-top: 0.7rem;
     border-top: 1px solid var(--border);
+}
+
+.article-lead {
+    background: none;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0 0 1.25rem;
+    color: #000;
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.5;
 }
 
 /* ================= LANDING & AUTH ================= */

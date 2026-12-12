@@ -153,7 +153,7 @@ foreverhealth/
 
 - Input: tanggal dan waktu pengukuran, bpm, kondisi (istirahat, aktif, setelah olahraga), catatan.
 - Tampilkan label hasil sesuai kondisi (lihat Bagian 8), grafik bpm terakhir, dan rata-rata detak istirahat 7 hari.
-- CRUD penuh. Disclaimer: bukan alat medis.
+- CRUD penuh.
 
 ### F8. Tracker Latihan (`workouts.php`)
 
@@ -196,8 +196,6 @@ foreverhealth/
 
 - Kondisi istirahat: di bawah 60 rendah (bisa normal pada orang terlatih); 60 sampai 100 normal; di atas 100 tinggi.
 - Kondisi aktif atau setelah olahraga: tampilkan persentase terhadap detak maksimum (220 − usia) dan zonanya: kurang dari 60% ringan sekali; 60 sampai 70% ringan; 70 sampai 80% sedang; 80 sampai 90% berat; di atas 90% maksimal.
-
-**Disclaimer wajib** (footer dan halaman terkait): Informasi pada website ini bersifat edukatif dan bukan pengganti saran, diagnosis, atau perawatan medis. Konsultasikan dengan tenaga kesehatan untuk kondisi tertentu.
 
 ## 9. Rancangan Database (MySQL)
 
@@ -344,7 +342,7 @@ Semua aturan dicek di sisi PHP. Aturan untuk login dan register juga dicek di JS
 
 ## 12. Desain dan UX
 
-- Tema: hijau/teal dengan putih (bersih, kesan sehat). Font: Poppins atau Inter (boleh disimpan lokal).
+- Tema: jingga dengan putih (bersih, kesan sehat). Font: Poppins atau Inter (boleh disimpan lokal).
 - Layout dalam: sidebar kiri (Dashboard, Tidur, Langkah, Kalori, Detak Jantung, Latihan, Kalkulator, Artikel, Profil), topbar dengan nama user dan tombol logout. Di mobile sidebar menjadi menu yang bisa dibuka-tutup.
 - Halaman login dan register: kartu di tengah, ilustrasi atau info singkat SDGs 3 di sisi kiri pada layar lebar.
 - Komponen yang dipakai ulang: kartu statistik, tabel riwayat, form modal atau form halaman, progress bar, badge kategori, pesan flash (sukses dan error).

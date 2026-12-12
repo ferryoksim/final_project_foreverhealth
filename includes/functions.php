@@ -301,7 +301,7 @@ function hr_label(int $bpm, string $condition, ?int $age = null): array
         return ['label' => 'Ringan (' . $pctText . ')', 'badge' => 'badge-success'];
     }
     if ($pct < 80.0) {
-        return ['label' => 'Sedang (' . $pctText . ')', 'badge' => 'badge-teal'];
+        return ['label' => 'Sedang (' . $pctText . ')', 'badge' => 'badge-orange'];
     }
     if ($pct <= 90.0) {
         return ['label' => 'Berat (' . $pctText . ')', 'badge' => 'badge-warning'];

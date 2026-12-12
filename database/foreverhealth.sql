@@ -214,7 +214,7 @@ INSERT INTO articles (title, category, summary, content, image, source, author_i
 (
   'Mengapa Tidur 7–9 Jam Setiap Malam Krusial untuk Mencegah Penyakit Kronis?',
   'tidur',
-  'Kurang tidur kronis meningkatkan risiko gangguan metabolisme, tekanan darah tinggi, serta penurunan konsentrasi harian.',
+  '"Kurang tidur kronis meningkatkan risiko gangguan metabolisme, tekanan darah tinggi, serta penurunan konsentrasi harian."',
   'Tidur bukan sekadar waktu istirahat pasif, melainkan fase pemulihan aktif bagi sistem saraf, hormon, dan kekebalan tubuh. Pada orang dewasa, durasi tidur ideal berada pada rentang 7 hingga 9 jam setiap malam.
 
 Ketika seseorang rutin tidur kurang dari 6 jam, tubuh mengalami peningkatan hormon stres kortisol serta gangguan regulasi hormon lapar (ghrelin dan leptin). Akibatnya, nafsu makan terhadap makanan tinggi gula dan kalori cenderung meningkat.
@@ -227,7 +227,7 @@ Langkah praktis memperbaiki kualitas tidur meliputi: menetapkan jam tidur dan ba
 (
   'Panduan Isi Piringku: Menyeimbangkan Karbohidrat, Protein, dan Serat Harian',
   'gizi',
-  'Prinsip gizi seimbang membantu menjaga berat badan ideal sekaligus menstabilkan kadar gula darah sepanjang hari.',
+  '"Prinsip gizi seimbang membantu menjaga berat badan ideal sekaligus menstabilkan kadar gula darah sepanjang hari."',
   'Pola makan seimbang tidak harus rumit atau mahal. Melalui konsep Isi Piringku, setengah bagian piring makan dianjurkan berisi sayuran dan buah-buahan yang kaya serat, vitamin, dan mineral, sedangkan setengah lainnya terbagi atas makanan pokok sumber karbohidrat serta lauk-pauk sumber protein.
 
 Memilih karbohidrat kompleks seperti nasi merah, ubi, atau oat memberikan pelepasan energi yang lebih stabil dibandingkan gula sederhana. Kombinasikan dengan sumber protein rendah lemak seperti ikan, dada ayam tanpa kulit, telur, tahu, dan tempe.
@@ -240,7 +240,7 @@ Mencatat asupan kalori harian membantu Anda mengenali porsi makan sebenarnya tan
 (
   'Target 8.000 Langkah Sehari: Dampak Nyata Jalan Kaki bagi Kesehatan Metabolik',
   'olahraga',
-  'Berjalan kaki secara rutin adalah aktivitas fisik paling mudah diakses untuk menurunkan risiko diabetes tipe 2 dan obesitas.',
+  '"Berjalan kaki secara rutin adalah aktivitas fisik paling mudah diakses untuk menurunkan risiko diabetes tipe 2 dan obesitas."',
   'Anda tidak selalu membutuhkan peralatan gym mahal untuk mulai aktif bergerak. Berjalan kaki dengan intensitas sedang sebanyak 7.000 hingga 10.000 langkah per hari terbukti membantu meningkatkan sensitivitas insulin, membakar kalori ekstra, serta memperkuat otot kaki dan sendi.
 
 Bagi mahasiswa maupun pekerja kantoran yang banyak duduk, cobalah memecah target langkah menjadi sesi-sesi singkat: berjalan 10 menit setelah makan siang, memilih tangga dibanding lift untuk 2–3 lantai, dan berjalan santai di sore hari.
@@ -253,7 +253,7 @@ Konsistensi setiap hari jauh lebih bermanfaat dibandingkan olahraga berat yang h
 (
   'Memahami Detak Jantung Istirahat dan Zona Latihan Kardiovaskular',
   'jantung',
-  'Mengetahui denyut nadi normal saat istirahat dan zona latihan membantu menjaga kesehatan jantung tetap optimal dan aman.',
+  '"Mengetahui denyut nadi normal saat istirahat dan zona latihan membantu menjaga kesehatan jantung tetap optimal dan aman."',
   'Detak jantung istirahat orang dewasa umumnya berkisar antara 60 hingga 100 denyut per menit (bpm). Denyut istirahat yang cenderung rendah dalam rentang normal sering kali mencerminkan efisiensi kerja otot jantung yang baik.
 
 Saat berolahraga, detak jantung meningkat untuk menyalurkan oksigen ke otot. Menggunakan patokan estimasi detak jantung maksimum (220 dikurangi usia), zona latihan sedang berada di kisaran 70% hingga 80% HRmax—zona yang efektif melatih kebugaran jantung dan paru-paru tanpa membebani tubuh secara berlebihan.
@@ -266,7 +266,7 @@ Selalu lakukan pemanasan sebelum latihan dan pendinginan setelahnya, serta seger
 (
   'Mengelola Stres Akademik dan Pekerjaan demi Kesehatan Mental (SDGs 3.4)',
   'mental',
-  'Kesehatan mental adalah bagian tak terpisahkan dari kesejahteraan menyeluruh. Kenali teknik sederhana meredakan stres harian.',
+  '"Kesehatan mental adalah bagian tak terpisahkan dari kesejahteraan menyeluruh. Kenali teknik sederhana meredakan stres harian."',
   'Target 3.4 dalam Sustainable Development Goals (SDGs) menekankan pentingnya promosi kesehatan mental dan kesejahteraan di samping pencegahan penyakit tidak menular. Stres berkepanjangan akibat tekanan studi maupun pekerjaan dapat memicu kelelahan emosional dan gangguan tidur.
 
 Beberapa langkah sederhana yang dapat diterapkan sehari-hari antara lain teknik pernapasan dalam (tarik napas 4 detik, tahan 4 detik, hembuskan 6 detik), meluangkan waktu 20–30 menit untuk aktivitas fisik ringan, serta menjaga batasan waktu istirahat dari layar digital.
@@ -279,7 +279,7 @@ Jangan ragu bercerita kepada teman tepercaya, keluarga, atau konselor profesiona
 (
   'Hidrasi Cukup dan Mengurangi Minuman Berpemanis dalam Kemasan',
   'gaya_hidup',
-  'Mengganti minuman tinggi gula dengan air putih adalah kebiasaan kecil yang berdampak besar bagi kesehatan jangka panjang.',
+  '"Mengganti minuman tinggi gula dengan air putih adalah kebiasaan kecil yang berdampak besar bagi kesehatan jangka panjang."',
   'Banyak orang tidak menyadari bahwa satu botol minuman manis dalam kemasan dapat menyumbang 150 hingga 250 kkal gula tambahan tanpa memberikan rasa kenyang. Jika dikonsumsi setiap hari, kebiasaan ini mempercepat kenaikan berat badan dan risiko resistensi insulin.
 
 Biasakan membawa botol air minum pribadi ke kampus atau tempat kerja dengan target konsumsi sekitar 2 liter air per hari (disesuaikan dengan aktivitas fisik dan cuaca). Jika menginginkan variasi rasa, tambahkan irisan lemon, daun mint, atau teh tawar tanpa gula.',
