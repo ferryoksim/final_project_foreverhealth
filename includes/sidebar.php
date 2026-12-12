@@ -20,7 +20,6 @@ $navItems = [
             <img src="img/logo.svg" alt="Logo Forever Health" class="brand-logo">
             <div>
                 <span class="brand-name">Forever Health</span>
-                <span class="brand-badge">SDGs 3</span>
             </div>
         </a>
         <button type="button" class="btn-icon sidebar-close-btn" id="sidebarClose" aria-label="Tutup menu">&times;</button>
@@ -52,8 +51,8 @@ $navItems = [
 
     <div class="sidebar-footer">
         <div class="sdg-pill">
-            <strong>Target SDGs 3.4</strong>
-            <span>Pencegahan penyakit tidak menular &amp; promosi kesejahteraan.</span>
+            <strong>SDGs 3.4</strong>
+            <span>Pencegahan penyakit tidak menular dan promosi kesejahteraan.</span>
         </div>
     </div>
 </aside>

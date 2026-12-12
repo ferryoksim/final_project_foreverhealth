@@ -223,7 +223,7 @@ require __DIR__ . '/includes/header.php';
                     <div class="stat-meta">Total pengeluaran kalori harian</div>
                 </div>
 
-                <div class="stat-card" style="background:var(--primary-soft); border-color:#99f6e4;">
+                <div class="stat-card" style="border-color:var(--primary);">
                     <div class="stat-label" style="color:var(--primary-dark);">Rekomendasi Target Kalori</div>
                     <div class="stat-value" id="prevTarget" style="font-size:1.35rem; color:var(--primary-dark);"><?= number_format((int)$calcResult['target'], 0, ',', '.') ?> <span class="stat-unit">kkal/hari</span></div>
                     <div class="stat-meta">Batas aman minimal 1.200 kkal/hari</div>

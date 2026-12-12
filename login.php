@@ -55,30 +55,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
 <div class="auth-page">
-    <div class="auth-side-info">
-        <div>
-            <a href="index.php" class="brand-link" style="color:#ffffff;">
-                <img src="img/logo.svg" alt="Logo Forever Health" class="brand-logo">
-                <div>
-                    <span class="brand-name" style="color:#ffffff;">Forever Health</span>
-                    <span class="brand-badge">SDGs 3</span>
-                </div>
-            </a>
-
-            <h2>Pantau Kesehatan Harian dengan Konsisten</h2>
-            <p>Masuk ke dashboard Anda untuk melihat ringkasan tidur, target langkah kaki, kalori masuk, detak jantung, dan latihan fisik 7 hari terakhir.</p>
-
-            <ul class="auth-highlights">
-                <li><strong>Akun Demo User:</strong> rina@foreverhealth.local / Password123</li>
-                <li><strong>Akun Demo Admin:</strong> admin@foreverhealth.local / Password123</li>
-            </ul>
-        </div>
-
-        <p style="font-size:0.8rem; opacity:0.85;">&copy; <?= date('Y') ?> Forever Health · SDGs 3 Target 3.4</p>
-    </div>
-
     <div class="auth-form-panel">
         <div class="auth-card">
+            <a href="index.php" class="auth-brand">
+                <img src="img/logo.svg" alt="" class="brand-logo">
+                <span>Forever Health</span>
+            </a>
             <h1>Masuk ke Akun</h1>
             <p class="auth-sub">Silakan masukkan email dan kata sandi Anda.</p>
 
@@ -120,6 +102,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </p>
             <p style="margin:0.5rem 0 0; font-size:0.82rem; text-align:center;">
                 <a href="index.php">&larr; Kembali ke Beranda</a>
+            </p>
+            <p class="auth-note">
+                Akun demo: rina@foreverhealth.local atau admin@foreverhealth.local<br>
+                Kata sandi: Password123
             </p>
         </div>
     </div>

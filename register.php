@@ -85,31 +85,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
 <div class="auth-page">
-    <div class="auth-side-info">
-        <div>
-            <a href="index.php" class="brand-link" style="color:#ffffff;">
-                <img src="img/logo.svg" alt="Logo Forever Health" class="brand-logo">
-                <div>
-                    <span class="brand-name" style="color:#ffffff;">Forever Health</span>
-                    <span class="brand-badge">SDGs 3</span>
-                </div>
-            </a>
-
-            <h2>Mulai Perjalanan Hidup Lebih Sehat Hari Ini</h2>
-            <p>Catat kebiasaan harian Anda secara terstruktur dan pantau progresnya melalui grafik mingguan yang mudah dipahami.</p>
-
-            <ul class="auth-highlights">
-                <li><strong>5 Pelacak Harian:</strong> Tidur, Langkah Kaki, Asupan Kalori, Detak Jantung, dan Latihan Fisik.</li>
-                <li><strong>Kalkulator Kalori Personal:</strong> Hitung BMR, TDEE, dan BMI langsung dari profil tubuh Anda.</li>
-                <li><strong>Edukasi Terkurasi:</strong> Artikel kesehatan berbasis sumber tepercaya untuk mendukung Target SDGs 3.4.</li>
-            </ul>
-        </div>
-
-        <p style="font-size:0.8rem; opacity:0.85;">&copy; <?= date('Y') ?> Forever Health · Health &amp; Wellbeing Tracker</p>
-    </div>
-
     <div class="auth-form-panel">
         <div class="auth-card">
+            <a href="index.php" class="auth-brand">
+                <img src="img/logo.svg" alt="" class="brand-logo">
+                <span>Forever Health</span>
+            </a>
             <h1>Buat Akun Baru</h1>
             <p class="auth-sub">Isi data di bawah untuk mulai mencatat kesehatan harian Anda.</p>
 
