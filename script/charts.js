@@ -3,6 +3,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (typeof Chart === 'undefined') return;
 
+    Chart.defaults.font.family = 'system-ui, -apple-system, "Segoe UI", Arial, sans-serif';
+    Chart.defaults.color = '#6d6d78';
+
     // 1. Dashboard: Grafik Langkah 7 Hari Terakhir
     const stepsCanvas = document.getElementById('stepsChart');
     if (stepsCanvas && window.FH_CHARTS && window.FH_CHARTS.steps) {
@@ -14,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 datasets: [{
                     label: 'Langkah Harian',
                     data: d.values,
-                    backgroundColor: '#0d9488'
+                    backgroundColor: '#fc4c02'
                 }]
             },
             options: {
@@ -34,8 +37,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 datasets: [{
                     label: 'Durasi Tidur (Jam)',
                     data: d.values,
-                    borderColor: '#059669',
-                    backgroundColor: 'rgba(16, 185, 129, 0.14)',
+                    borderColor: '#fc4c02',
+                    backgroundColor: 'rgba(252, 76, 2, 0.08)',
                     fill: true
                 }]
             },
@@ -56,7 +59,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 datasets: [{
                     label: 'Asupan Kalori (kkal)',
                     data: d.values,
-                    backgroundColor: '#14b8a6'
+                    backgroundColor: '#fc4c02'
                 }]
             },
             options: {
@@ -76,8 +79,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 datasets: [{
                     label: 'Detak Jantung (bpm)',
                     data: d.values,
-                    borderColor: '#dc2626',
-                    backgroundColor: 'rgba(220, 38, 38, 0.12)',
+                    borderColor: '#242428',
+                    backgroundColor: 'rgba(36, 36, 40, 0.06)',
                     fill: true
                 }]
             },

@@ -33,7 +33,6 @@ try {
             <img src="img/logo.svg" alt="Logo Forever Health" class="brand-logo">
             <div>
                 <span class="brand-name">Forever Health</span>
-                <span class="brand-badge">SDGs 3</span>
             </div>
         </a>
 
@@ -51,8 +50,7 @@ try {
 <section class="hero-section">
     <div class="public-container hero-grid">
         <div>
-            <span class="hero-eyebrow">Mendukung SDGs 3 · Target 3.4</span>
-            <h1 class="hero-title">Bangun Kebiasaan Sehat Harian dalam <span>Satu Dashboard</span></h1>
+            <h1 class="hero-title">Catat Kebiasaan Sehat Harian di Satu Dashboard</h1>
             <p class="hero-desc">
                 Forever Health membantu Anda mencatat pola tidur, langkah kaki, asupan kalori, detak jantung, dan latihan fisik secara konsisten guna mencegah penyakit tidak menular serta meningkatkan kesejahteraan fisik dan mental.
             </p>
@@ -66,9 +64,6 @@ try {
             </div>
         </div>
 
-        <div>
-            <img src="img/hero-health.svg" alt="Ilustrasi Dashboard Forever Health SDGs 3">
-        </div>
     </div>
 </section>
 
@@ -81,19 +76,16 @@ try {
 
         <div class="grid-3">
             <div class="card">
-                <span class="badge badge-teal" style="margin-bottom:0.65rem;">01 · Tidur &amp; Pemulihan</span>
                 <h3 class="card-title">Tracker Jam &amp; Kualitas Tidur</h3>
                 <p class="card-subtitle">Hitung durasi tidur otomatis termasuk yang melewati tengah malam, pantau kategori tidur dewasa, dan evaluasi rata-rata 7 hari terakhir.</p>
             </div>
 
             <div class="card">
-                <span class="badge badge-success" style="margin-bottom:0.65rem;">02 · Aktivitas Fisik</span>
                 <h3 class="card-title">Target Langkah &amp; Latihan MET</h3>
                 <p class="card-subtitle">Tetapkan target langkah harian, pantau estimasi jarak dan kalori, serta hitung kalori terbakar latihan fisik berbasis nilai MET dan berat badan Anda.</p>
             </div>
 
             <div class="card">
-                <span class="badge badge-info" style="margin-bottom:0.65rem;">03 · Nutrisi &amp; Jantung</span>
                 <h3 class="card-title">Kalkulator BMR/TDEE &amp; Detak Jantung</h3>
                 <p class="card-subtitle">Hitung kebutuhan kalori harian dengan rumus Mifflin-St Jeor, catat asupan makan, dan klasifikasikan zona detak jantung saat istirahat maupun olahraga.</p>
             </div>
