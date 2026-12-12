@@ -59,7 +59,7 @@ require __DIR__ . '/includes/header.php';
         <img src="uploads/articles/<?= e($article['image']) ?>" alt="<?= e($article['title']) ?>" style="width:100%; max-height:380px; object-fit:cover; border-radius:var(--radius-md); margin-bottom:1.35rem;">
     <?php endif; ?>
 
-    <div class="article-lead"">
+    <div class="article-lead">
         <?= e($article['summary']) ?>
     </div>
 
