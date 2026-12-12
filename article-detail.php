@@ -66,10 +66,6 @@ require __DIR__ . '/includes/header.php';
     <div style="font-size:1rem; line-height:1.8; color:var(--text);">
         <?= nl2br(e($article['content'])) ?>
     </div>
-
-    <div class="disclaimer-box" style="margin-top:1.75rem;">
-        <strong>Disclaimer Medis:</strong> Informasi pada artikel ini bersifat edukatif dan bukan pengganti saran, diagnosis, atau perawatan medis. Konsultasikan dengan tenaga kesehatan untuk kondisi tertentu.
-    </div>
 </article>
 
 <?php if (!empty($relatedArticles)): ?>

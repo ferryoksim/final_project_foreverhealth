@@ -131,9 +131,6 @@ try {
 
 <footer class="app-footer">
     <div class="public-container">
-        <p class="disclaimer-text">
-            <strong>Disclaimer Medis:</strong> Informasi pada website ini bersifat edukatif dan bukan pengganti saran, diagnosis, atau perawatan medis. Konsultasikan dengan tenaga kesehatan untuk kondisi tertentu.
-        </p>
         <p class="footer-meta">&copy; <?= date('Y') ?> <?= e(APP_NAME) ?> · Final Project Website Health &amp; Wellbeing Tracker (SDGs 3)</p>
     </div>
 </footer>

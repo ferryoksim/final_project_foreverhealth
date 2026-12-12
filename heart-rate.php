@@ -228,10 +228,6 @@ require __DIR__ . '/includes/header.php';
             <button type="submit" class="btn btn-primary"><?= $editRecord ? 'Simpan Perubahan' : 'Simpan Catatan' ?></button>
         </div>
     </form>
-
-    <div class="disclaimer-box">
-        <strong>Perhatian:</strong> Fitur pencatat detak jantung ini bukan alat medis dan tidak digunakan untuk diagnosis gangguan kardiovaskular. Segera hubungi tenaga medis apabila Anda mengalami nyeri dada, sesak napas, atau pusing berat.
-    </div>
 </section>
 
 <!-- Tabel Riwayat -->

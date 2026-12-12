@@ -237,10 +237,6 @@ require __DIR__ . '/includes/header.php';
                 <button type="submit" class="btn btn-secondary btn-block">Simpan <?= number_format((int)$calcResult['target'], 0, ',', '.') ?> kkal sebagai Target Kalori</button>
             </form>
         <?php endif; ?>
-
-        <div class="disclaimer-box">
-            <strong>Disclaimer:</strong> Perhitungan BMR, TDEE, dan BMI merupakan estimasi edukatif berdasarkan rumus standar Mifflin-St Jeor dan bukan pengganti konsultasi ahli gizi atau dokter.
-        </div>
     </div>
 </section>
 
