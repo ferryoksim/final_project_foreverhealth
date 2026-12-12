@@ -114,7 +114,7 @@ img { max-width: 100%; display: block; }
 .badge-warning { color: var(--warning); }
 .badge-danger  { color: var(--danger); }
 .badge-info    { color: var(--text-muted); }
-.badge-teal    { color: var(--primary-dark); }
+.badge-orange    { color: var(--primary-dark); }
 .badge-neutral { color: var(--text-light); }
 
 /* ================= ALERTS ================= */
@@ -449,6 +449,19 @@ textarea.form-control { min-height: 100px; resize: vertical; }
     color: var(--text-light);
     padding-top: 0.7rem;
     border-top: 1px solid var(--border);
+}
+
+.article-lead {
+    background: none;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0 0 1.25rem;
+    color: #000;
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.5;
 }
 
 /* ================= LANDING & AUTH ================= */

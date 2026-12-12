@@ -114,7 +114,7 @@ try {
                     <?php endif; ?>
 
                     <div class="article-body">
-                        <div><span class="badge badge-teal"><?= e(label_article_category($art['category'])) ?></span></div>
+                        <div><span class="badge badge-orange"><?= e(label_article_category($art['category'])) ?></span></div>
                         <h3 class="article-title"><?= e($art['title']) ?></h3>
                         <p class="article-summary"><?= e($art['summary']) ?></p>
                         <div class="article-meta">

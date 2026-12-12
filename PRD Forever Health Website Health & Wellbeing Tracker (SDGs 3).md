@@ -342,7 +342,7 @@ Semua aturan dicek di sisi PHP. Aturan untuk login dan register juga dicek di JS
 
 ## 12. Desain dan UX
 
-- Tema: hijau/teal dengan putih (bersih, kesan sehat). Font: Poppins atau Inter (boleh disimpan lokal).
+- Tema: jingga dengan putih (bersih, kesan sehat). Font: Poppins atau Inter (boleh disimpan lokal).
 - Layout dalam: sidebar kiri (Dashboard, Tidur, Langkah, Kalori, Detak Jantung, Latihan, Kalkulator, Artikel, Profil), topbar dengan nama user dan tombol logout. Di mobile sidebar menjadi menu yang bisa dibuka-tutup.
 - Halaman login dan register: kartu di tengah, ilustrasi atau info singkat SDGs 3 di sisi kiri pada layar lebar.
 - Komponen yang dipakai ulang: kartu statistik, tabel riwayat, form modal atau form halaman, progress bar, badge kategori, pesan flash (sukses dan error).

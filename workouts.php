@@ -255,7 +255,7 @@ require __DIR__ . '/includes/header.php';
                     <?php foreach ($logs as $row): ?>
                         <tr>
                             <td><strong><?= e(format_date_id($row['workout_date'])) ?></strong></td>
-                            <td><span class="badge badge-teal"><?= e(label_workout_type($row['workout_type'])) ?></span></td>
+                            <td><span class="badge badge-orange"><?= e(label_workout_type($row['workout_type'])) ?></span></td>
                             <td><?= (int)$row['duration_minutes'] ?> menit</td>
                             <td><?= $row['distance_km'] !== null ? number_format((float)$row['distance_km'], 2, ',', '.') . ' km' : '-' ?></td>
                             <td>~<?= number_format((int)$row['calories_burned'], 0, ',', '.') ?> kkal</td>

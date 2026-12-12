@@ -221,7 +221,7 @@ require __DIR__ . '/includes/header.php';
         <div>
             <div class="stat-label">Latihan 7 Hari Terakhir</div>
             <div class="stat-value"><?= number_format($weeklyWorkoutMins, 0, ',', '.') ?> <span class="stat-unit">menit</span></div>
-            <span class="badge badge-teal">~<?= number_format($weeklyWorkoutBurn, 0, ',', '.') ?> kkal terbakar</span>
+            <span class="badge badge-orange">~<?= number_format($weeklyWorkoutBurn, 0, ',', '.') ?> kkal terbakar</span>
             <div class="stat-meta">Periode <?= e(format_date_id($sevenDaysAgo)) ?> – <?= e(format_date_id($today)) ?></div>
         </div>
     </div>
@@ -298,7 +298,7 @@ require __DIR__ . '/includes/header.php';
                     <?php endif; ?>
 
                     <div class="article-body">
-                        <div><span class="badge badge-teal"><?= e(label_article_category($art['category'])) ?></span></div>
+                        <div><span class="badge badge-orange"><?= e(label_article_category($art['category'])) ?></span></div>
                         <h3 class="article-title"><?= e($art['title']) ?></h3>
                         <p class="article-summary"><?= e($art['summary']) ?></p>
                         <div class="article-meta">

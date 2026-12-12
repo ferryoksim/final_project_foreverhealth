@@ -278,7 +278,7 @@ require __DIR__ . '/includes/header.php';
                 <tbody>
                     <?php foreach ($dayLogs as $row): ?>
                         <tr>
-                            <td><span class="badge badge-teal"><?= e(label_meal_type($row['meal_type'])) ?></span></td>
+                            <td><span class="badge badge-orange"><?= e(label_meal_type($row['meal_type'])) ?></span></td>
                             <td><strong><?= e($row['food_name']) ?></strong></td>
                             <td><?= number_format((int)$row['calories'], 0, ',', '.') ?> kkal</td>
                             <td><?= e($row['notes'] ?: '-') ?></td>

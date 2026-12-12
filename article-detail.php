@@ -42,7 +42,7 @@ require __DIR__ . '/includes/header.php';
 
 <article class="card" style="max-width:880px;">
     <div style="margin-bottom:0.85rem;">
-        <span class="badge badge-teal"><?= e(label_article_category($article['category'])) ?></span>
+        <span class="badge badge-orange"><?= e(label_article_category($article['category'])) ?></span>
     </div>
 
     <h1 style="margin:0 0 0.65rem; font-size:1.75rem; line-height:1.28;"><?= e($article['title']) ?></h1>
@@ -59,7 +59,7 @@ require __DIR__ . '/includes/header.php';
         <img src="uploads/articles/<?= e($article['image']) ?>" alt="<?= e($article['title']) ?>" style="width:100%; max-height:380px; object-fit:cover; border-radius:var(--radius-md); margin-bottom:1.35rem;">
     <?php endif; ?>
 
-    <div style="background:var(--primary-soft); border-left:4px solid var(--primary); padding:0.9rem 1.1rem; border-radius:0 var(--radius-sm) var(--radius-sm) 0; margin-bottom:1.35rem; font-weight:500; color:var(--primary-dark);">
+    <div class="article-lead"">
         <?= e($article['summary']) ?>
     </div>
 
@@ -74,7 +74,7 @@ require __DIR__ . '/includes/header.php';
     <div class="grid-3">
         <?php foreach ($relatedArticles as $rel): ?>
             <div style="border:1px solid var(--border); border-radius:var(--radius-md); padding:1rem; background:var(--bg);">
-                <span class="badge badge-teal" style="margin-bottom:0.45rem;"><?= e(label_article_category($rel['category'])) ?></span>
+                <span class="badge badge-orange" style="margin-bottom:0.45rem;"><?= e(label_article_category($rel['category'])) ?></span>
                 <h3 style="margin:0 0 0.4rem; font-size:0.96rem;"><?= e($rel['title']) ?></h3>
                 <p style="margin:0 0 0.7rem; font-size:0.82rem; color:var(--text-muted);"><?= e($rel['summary']) ?></p>
                 <a href="article-detail.php?id=<?= (int)$rel['id'] ?>" style="font-size:0.83rem; font-weight:700;">Baca Artikel &rarr;</a>

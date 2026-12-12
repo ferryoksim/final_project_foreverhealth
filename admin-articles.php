@@ -253,7 +253,7 @@ require __DIR__ . '/includes/header.php';
                             <strong><?= e($art['title']) ?></strong>
                             <div style="font-size:0.78rem; color:var(--text-light);"><?= e($art['summary']) ?></div>
                         </td>
-                        <td><span class="badge badge-teal"><?= e(label_article_category($art['category'])) ?></span></td>
+                        <td><span class="badge badge-orange"><?= e(label_article_category($art['category'])) ?></span></td>
                         <td><?= e($art['author_name']) ?></td>
                         <td><?= e(format_date_id($art['created_at'])) ?></td>
                         <td>
